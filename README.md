@@ -91,6 +91,7 @@ SCAS 不將核心邏輯綁定於任何單一社交平台。
 - Discord
 - LINE
 - Matrix
+- WeChat
 - 其他支援訊息整合的社交平台
 
 上述為可擴充方向，並非代表所有平台目前都已完成實作。
@@ -134,7 +135,7 @@ SCAS 支援可配置的 Persona。
 - 模型生成參數
 - 初次接觸時的開場訊息
 
-Persona 與平台適配器分離，因此不同平台或帳號可以使用不同 Persona。
+# Persona 與平台適配器分離，因此不同平台或帳號可以使用不同 Persona。當然，本系統也沒有限制AI身份數量、平台帳號數量
 
 ## 📦 訊息派送與可靠性
 
@@ -280,6 +281,7 @@ Instagram 真實訊息收發| ✅ 已驗證
 Telegram Adapter| 🔜 未來擴充
 Discord Adapter| 🔜 未來擴充
 LINE Adapter| 🔜 未來擴充
+WeChat Adapter| 🔜 未來擴充
 其他作業系統完整驗證| 🔜 未來工作
 
 ## 🔐 安全注意事項
