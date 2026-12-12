@@ -1,0 +1,11 @@
+# Format:
+# "platform:account_id" = "persona_id"
+
+[accounts]
+"mock:account-001" = "personal-assistant"
+"mock:nova-001" = "nova"
+
+# Instagram accounts will be configured later:
+# "instagram:YOUR_ACCOUNT_ID" = "personal-assistant"
+# "instagram:NOVA_ACCOUNT_ID" = "nova"
+

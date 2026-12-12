@@ -1,0 +1,12 @@
+max_concurrent_requests = 1
+
+[provider]
+type = "llama_cpp"
+
+[llama_cpp]
+base_url = "http://127.0.0.1:8081"
+model = "local-model"
+timeout_seconds = 120
+system_prompt_suffix = "/no_think"
+api_key = ""
+

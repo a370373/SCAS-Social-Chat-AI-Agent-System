@@ -1,0 +1,15 @@
+# Instagram account registry example.
+# Replace account IDs with your own Instagram account IDs.
+# Access tokens must be provided through environment variables.
+
+[accounts.owner]
+account_id = "YOUR_OWNER_INSTAGRAM_ACCOUNT_ID"
+token_env = "INSTAGRAM_OWNER_ACCESS_TOKEN"
+persona = "personal-assistant"
+mode = "proxy"
+
+[accounts.nova]
+account_id = "YOUR_NOVA_INSTAGRAM_ACCOUNT_ID"
+token_env = "INSTAGRAM_NOVA_ACCESS_TOKEN"
+persona = "nova"
+mode = "independent"
