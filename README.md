@@ -1164,6 +1164,17 @@ SCAS 的長期目標是建立一套可由不同開發者擴充的平台型 Socia
 
 ---
 
+
+## 🏆 Ecosystem & Showcase — 生態合作與展示 ✨ 官方特邀入駐 / Featured Showcase
+
+- 本專進駐由 熾光時代、香港科技大學（廣州）、紫金山實驗室、國際AI算力協會 等機構協辦的 Agent2048 全球智能體大賽平台。
+
+- 官方網站：https://agent2048.com/zh
+
+- 專案網址：https://agent2048.com/zh/projects/uvassb1qvrk6
+
+---
+
 ## 📬 聯繫創作者
 
 - Gmail: b0953166696@gmail.com
